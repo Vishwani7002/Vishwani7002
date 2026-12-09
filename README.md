@@ -101,6 +101,17 @@ A DBMS-based resource management system featuring bookings and conflict detectio
 </td>
 <td width="50%">
 
+### Legal Lens - AI Legal Document Analyser
+
+An AI tool that reads legal documents, explains them in simple words, and points out risky parts.
+
+<a href="https://github.com/Vishwani7002/legallens">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%">
+
 ### ✨ More Projects Coming Soon
 
 Continuously experimenting with new ideas, technologies and practical applications.
