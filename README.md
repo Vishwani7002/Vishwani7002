@@ -112,6 +112,10 @@ An AI tool that reads legal documents, explains them in simple words, and points
 </td>
 <td width="50%">
 
+
+
+
+
 ## 🌷 Currently Exploring
 
 - Retrieval-Augmented Generation (RAG)
