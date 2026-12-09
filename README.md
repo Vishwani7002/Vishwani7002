@@ -112,16 +112,6 @@ An AI tool that reads legal documents, explains them in simple words, and points
 </td>
 <td width="50%">
 
-### ✨ More Projects Coming Soon
-
-Continuously experimenting with new ideas, technologies and practical applications.
-
-</td>
-</tr>
-</table>
-
----
-
 ## 🌷 Currently Exploring
 
 - Retrieval-Augmented Generation (RAG)
