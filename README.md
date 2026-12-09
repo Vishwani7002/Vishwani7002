@@ -59,12 +59,11 @@
 </p>
 
 ---
-
 ## 🚀 Featured Projects
 
-<table>
+<table align="center" width="100%">
 <tr>
-<td width="50%">
+<td width="50%" valign="top" align="center">
 
 ### 📈 Demand Forecasting
 
@@ -75,7 +74,7 @@ Time-series-based demand forecasting using machine learning techniques.
 </a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top" align="center">
 
 ### 💬 Sentiment Analysis
 
@@ -88,7 +87,7 @@ An NLP and machine learning project for analyzing sentiment in text.
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top" align="center">
 
 ### 🏫 Smart Campus Resource Allocation and Conflict Detection
 
@@ -99,9 +98,9 @@ A DBMS-based resource management system featuring bookings and conflict detectio
 </a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top" align="center">
 
-### Legal Lens - AI Legal Document Analyser
+### ⚖️ Legal Lens - AI Legal Document Analyser
 
 An AI tool that reads legal documents, explains them in simple words, and points out risky parts.
 
@@ -110,11 +109,10 @@ An AI tool that reads legal documents, explains them in simple words, and points
 </a>
 
 </td>
-<td width="50%">
+</tr>
+</table>
 
-
-
-
+---
 
 ## 🌷 Currently Exploring
 
@@ -125,7 +123,6 @@ An AI tool that reads legal documents, explains them in simple words, and points
 - Full Stack Development
 
 ---
-
 ## 📊 GitHub Streak Statistics
 
 <div align="center">
