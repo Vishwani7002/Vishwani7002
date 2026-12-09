@@ -90,7 +90,7 @@ An NLP and machine learning project for analyzing sentiment in text.
 <tr>
 <td width="50%">
 
-### 🏫 Intelligent Resource Allocation
+### 🏫 Smart Campus Resource Allocation and Conflict Detection
 
 A DBMS-based resource management system featuring bookings and conflict detection.
 
