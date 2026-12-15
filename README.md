@@ -24,12 +24,12 @@
 
 ## 👩‍🦰 About Me
 
-- 🎓 Interested in Artificial Intelligence and Machine Learning.
-- 🤖 Exploring Machine Learning, Deep Learning, NLP, RAG and LLMs.
-- 💻 Building practical AI-powered applications and full-stack projects.
-- 🧠 I enjoy understanding how things work and turning ideas into working solutions.
-- 🎨 Interested in creativity, problem-solving and learning new technologies.
-- 🚀 Always curious, always building, always improving.
+- Building Full-stack projects and applications.
+- Exploring Machine Learning, Deep Learning, NLP, RAG and LLMs.
+- Constructing practical AI-powered applications.
+- I usually enjoy problem solving and turning my random thoughts into working solutions.
+- Interested in creatively solving anything and also learning new technologies.
+- Always curious, always building, always improving, always exploring too!!!.
 
 ---
 
@@ -133,10 +133,10 @@ An AI tool that reads legal documents, explains them in simple words, and points
 
 <div align="center">
 
-🌙 My Formula E3 : **Explore. Experiment. Evolve.**
+😌 My Formula E3 : **Explore. Experiment. Evolve.**
 
-Building my own path, Debugging. 💜
+Currently Building My Own Path, Debugging. 💜
 <br/>
-Learning and Exploring Always!!!
+A Curious Bud Thinking How Things Actually Work!!
 </div>
 
