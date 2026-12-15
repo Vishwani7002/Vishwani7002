@@ -55,7 +55,7 @@
 ### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=vscode,git,github,mysql,linux,pycharm,streamlit,huggingface,jupyternotebook,&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=vscode,git,github,mysql,linux,pycharm,streamlit,hugging face,jupyter notebook,&theme=dark"/>
 </p>
 
 ---
@@ -133,15 +133,10 @@ An AI tool that reads legal documents, explains them in simple words, and points
 
 <div align="center">
 
-🌙 **Explore. Experiment. Evolve.**
+🌙 My Formula E3 **Explore. Experiment. Evolve.**
 
 Building my own path, Debugging. 💜
-
 <br/>
-
 Learning and Exploring Always!!!
-
-💜 🪻 ✨
-
 </div>
 
