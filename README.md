@@ -132,6 +132,11 @@ An AI tool that reads legal documents, explains them in simple words, and points
 ---
 
 <div align="center">
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=Vishwani7002&color=8b5cf6&style=for-the-badge&label=PROFILE+VIEWS)
+
+</div>
 
 🌙 **Explore. Experiment. Evolve.**
 
