@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- ELEGANT STATIC NAME -->
-<img src="https://readme-typing-svg.demolab.com?font=Lucida&size=65&duration=1&pause=999999&color=C8A2F5&center=true&vCenter=true&repeat=false&width=900&height=70&lines=Vishwani+Venishetty" alt="Vishwani Venishetty"/>
+<img src="https://readme-typing-svg.demolab.com?font=Allura&size=65&duration=1&pause=999999&color=C8A2F5&center=true&vCenter=true&repeat=false&width=900&height=70&lines=Vishwani+Venishetty" alt="Vishwani Venishetty"/>
 <br/>
 <!-- ANIMATED INTRODUCTION -->
-<img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=25&duration=2800&pause=1100&color=D8B4FE&center=true&vCenter=true&width=1000&height=40&lines=Turning+curiosity+into+things+that+work+%E2%9C%A8;Learning+by+building%2C+testing+and+improving+%F0%9F%92%9C;From+ideas+to+intelligent+applications+%F0%9F%9A%80;Exploring+AI+and+creating+practical+solutions+%F0%9F%8C%B7;Always+curious%2C+always+creating%2C+always+growing+%F0%9F%AA%BB" alt="Personal Introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=25&duration=2800&pause=1100&color=D8B4FE&center=true&vCenter=true&width=1000&height=40&lines=Turning+my+ideas+into+things+that+actually+work+%E2%9C%A8;Learning+by+building%2C+testing%2C+exploring+and+improving+%F0%9F%92%9C;From+thoughts+to+intelligent+applications+%F0%9F%9A%80;Exploring+AI+and+creating+practical+solutions+%F0%9F%8C%B7;Always+curious%2C+always+creating%2C+always+growing+%F0%9F%AA%BB" alt="Personal Introduction"/>
 <br/>
 <!-- TAGLINE -->
 <b>Artificial Intelligence</b> &nbsp;•&nbsp; <b>Machine Learning</b> &nbsp;•&nbsp; <b>RAG, LLMs</b> &nbsp;•&nbsp; <b>NLP</b> &nbsp;•&nbsp;<b>Full Stack Development</b>
