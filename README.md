@@ -55,7 +55,7 @@
 ### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=vscode,git,github,mysql,linux,pycharm,streamlit,&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=vscode,git,github,mysql,linux,pycharm,streamlit,huggingface,jupyternotebook,&theme=dark"/>
 </p>
 
 ---
@@ -118,7 +118,7 @@ An AI tool that reads legal documents, explains them in simple words, and points
 
 - Retrieval-Augmented Generation (RAG)
 - Large Language Models (LLMs)
-- AI Agents and Generative AI
+- Agentic AI and Generative AI
 - Advanced NLP applications
 - Full Stack Development
 
@@ -135,17 +135,13 @@ An AI tool that reads legal documents, explains them in simple words, and points
 
 🌙 **Explore. Experiment. Evolve.**
 
-Building my own path, one line of code at a time. 💜
+Building my own path, Debugging. 💜
 
 <br/>
 
-Thank you for visiting my little corner of GitHub!
+Learning and Exploring Always!!!
 
 💜 🪻 ✨
 
 </div>
-<div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=Vishwani7002&color=8b5cf6&style=for-the-badge&label=PROFILE+VIEWS)
-
-</div>
