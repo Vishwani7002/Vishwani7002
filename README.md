@@ -130,11 +130,11 @@ An AI tool that reads legal documents, explains them in simple words, and points
 
 <div align="center">
 
-😌 My Formula E3 : **Explore. Experiment. Evolve.**
+😌 My Formula 3E's : **Explore. Experiment. Evolve.**
 
 Currently Building My Own Path, Debugging. 💜
 
 <br/>
-A Curious Bud Thinking How Things Actually Work!!
+A Curious Bud Exploring How Things Actually Work!!
 </div>
 
