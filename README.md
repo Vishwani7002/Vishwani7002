@@ -17,6 +17,10 @@
 <a href="https://linkedin.com/in/vishwani-v7">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+&nbsp;
+<a href="https://mail.google.com/mail/u/?authuser=vishwanivenishetty03@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 </div>
 
@@ -121,13 +125,6 @@ An AI tool that reads legal documents, explains them in simple words, and points
 - Agentic AI and Generative AI
 - Advanced NLP applications
 - Full Stack Development
-
----
-## 📊 GitHub Stats
-
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=Vishwani7002&theme=tokyonight&background=17132B&ring=C084FC&fire=E879F9&currStreakLabel=C084FC&sideLabels=D8B4FE&dates=BBA8D9&hide_border=true" width="85%" alt="GitHub Streak Statistics"/>
-</div>
 
 ---
 
