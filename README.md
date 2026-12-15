@@ -135,9 +135,6 @@ An AI tool that reads legal documents, explains them in simple words, and points
 Currently Building My Own Path, Debugging. 💜
 
 <br/>
-
 A Curious Bud Thinking How Things Actually Work!!
-
-
 </div>
 
