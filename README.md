@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ELEGANT STATIC NAME -->
-<img src="https://readme-typing-svg.demolab.com?font=Allura&size=65&duration=1&pause=999999&color=C8A2F5&center=true&vCenter=true&repeat=false&width=900&height=70&lines=Vishwani+Venishetty" alt="Vishwani Venishetty"/>
+<img src="https://readme-typing-svg.demolab.com?font=Futura&size=65&duration=1&pause=999999&color=C8A2F5&center=true&vCenter=true&repeat=false&width=900&height=70&lines=Vishwani+Venishetty" alt="Vishwani Venishetty"/>
 <br/>
 <!-- ANIMATED INTRODUCTION -->
 <img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=25&duration=2800&pause=1100&color=D8B4FE&center=true&vCenter=true&width=1000&height=40&lines=Turning+curiosity+into+things+that+work+%E2%9C%A8;Learning+by+building%2C+testing+and+improving+%F0%9F%92%9C;From+ideas+to+intelligent+applications+%F0%9F%9A%80;Exploring+AI+and+creating+practical+solutions+%F0%9F%8C%B7;Always+curious%2C+always+creating%2C+always+growing+%F0%9F%AA%BB" alt="Personal Introduction"/>
@@ -14,7 +14,7 @@
 <img src="https://img.shields.io/badge/GitHub-Vishwani7002-30204D?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 &nbsp;
-<a href="YOUR_LINKEDIN_PROFILE_URL">
+<a href="https://linkedin.com/in/vishwani-v7">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
@@ -22,7 +22,7 @@
 
 ---
 
-## 💜 About Me
+## 👩‍🦰 About Me
 
 - 🎓 Interested in Artificial Intelligence and Machine Learning.
 - 🤖 Exploring Machine Learning, Deep Learning, NLP, RAG and LLMs.
@@ -33,12 +33,12 @@
 
 ---
 
-## 🪻 Technical Skills
+## 🚀 Technical Skills
 
 ### Programming Languages
 
 <div align="left">
-<img src="https://skillicons.dev/icons?i=python,c,java,mysql,html,css,js&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,c,java,mysql,html,css,js,cpp&theme=dark"/>
 </div>
 
 ### AI / ML / Development
@@ -55,11 +55,11 @@
 ### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=vscode,git,github,mysql,linux,pycharm,streamlit,hugging face,jupyter notebook,&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=vscode,git,github,mysql,linux,pycharm,streamlit,huggingface,jupyternotebook,&theme=dark"/>
 </p>
 
 ---
-## 🚀 Featured Projects
+## ✨ Featured Projects
 
 <table align="center" width="100%">
 <tr>
@@ -114,7 +114,7 @@ An AI tool that reads legal documents, explains them in simple words, and points
 
 ---
 
-## 🌷 Currently Exploring
+## 🎯 Currently Exploring
 
 - Retrieval-Augmented Generation (RAG)
 - Large Language Models (LLMs)
@@ -123,7 +123,7 @@ An AI tool that reads legal documents, explains them in simple words, and points
 - Full Stack Development
 
 ---
-## 📊 GitHub Streak Statistics
+## 📊 GitHub Stats
 
 <div align="center">
 <img src="https://streak-stats.demolab.com?user=Vishwani7002&theme=tokyonight&background=17132B&ring=C084FC&fire=E879F9&currStreakLabel=C084FC&sideLabels=D8B4FE&dates=BBA8D9&hide_border=true" width="85%" alt="GitHub Streak Statistics"/>
@@ -133,7 +133,7 @@ An AI tool that reads legal documents, explains them in simple words, and points
 
 <div align="center">
 
-🌙 My Formula E3 **Explore. Experiment. Evolve.**
+🌙 My Formula E3 : **Explore. Experiment. Evolve.**
 
 Building my own path, Debugging. 💜
 <br/>
