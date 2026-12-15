@@ -133,7 +133,11 @@ An AI tool that reads legal documents, explains them in simple words, and points
 😌 My Formula E3 : **Explore. Experiment. Evolve.**
 
 Currently Building My Own Path, Debugging. 💜
+
 <br/>
+
 A Curious Bud Thinking How Things Actually Work!!
+
+
 </div>
 
