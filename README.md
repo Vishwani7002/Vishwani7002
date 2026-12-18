@@ -1,124 +1,49 @@
 <div align="center">
 
-<!-- ELEGANT STATIC NAME -->
-<img src="https://readme-typing-svg.demolab.com?font=Allura&size=65&duration=1&pause=999999&color=C8A2F5&center=true&vCenter=true&repeat=false&width=900&height=70&lines=Vishwani+Venishetty" alt="Vishwani Venishetty"/>
-<br/>
-<!-- ANIMATED INTRODUCTION -->
-<img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=25&duration=2800&pause=1100&color=D8B4FE&center=true&vCenter=true&width=1000&height=40&lines=Turning+my+ideas+into+things+that+actually+work+%E2%9C%A8;Learning+by+building%2C+testing%2C+exploring+and+improving+%F0%9F%92%9C;From+thoughts+to+intelligent+applications+%F0%9F%9A%80;Exploring+AI+and+creating+practical+solutions+%F0%9F%8C%B7;Always+curious%2C+always+creating%2C+always+growing+%F0%9F%AA%BB" alt="Personal Introduction"/>
-<br/>
-<!-- TAGLINE -->
-<b>Artificial Intelligence</b> &nbsp;•&nbsp; <b>Machine Learning</b> &nbsp;•&nbsp; <b>RAG, LLMs</b> &nbsp;•&nbsp; <b>NLP</b> &nbsp;•&nbsp;<b>Full Stack Development</b>
-<br/><br/>
-<!-- SOCIAL LINKS -->
-<a href="https://github.com/Vishwani7002">
-<img src="https://img.shields.io/badge/GitHub-Vishwani7002-30204D?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://linkedin.com/in/vishwani-v7">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://mail.google.com/mail/u/?authuser=vishwanivenishetty03@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+# Vishwani Venishetty
+
+Artificial Intelligence • Machine Learning • RAG, LLMs • NLP • Full Stack Development
+
+[GitHub](https://github.com/Vishwani7002) &nbsp;|&nbsp; [LinkedIn](https://linkedin.com/in/vishwani-v7) &nbsp;|&nbsp; [Email](mailto:vishwanivenishetty03@gmail.com)
 
 </div>
 
 ---
 
-## 👩‍🦰 About Me
+## About Me
 
-- Building Full-stack projects and applications.
-- Exploring Machine Learning, Deep Learning, NLP, RAG and LLMs.
-- Constructing practical AI-powered applications.
-- I usually enjoy problem solving and turning my random thoughts into working solutions.
-- Interested in creatively solving anything and also learning new technologies.
-- Always curious, always building, always improving, always exploring too!!!.
-
----
-
-## 🚀 Technical Skills
-
-### Programming Languages
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=python,c,java,mysql,html,css,js,cpp&theme=dark"/>
-</div>
-
-### AI / ML / Development
-
-<p>
-<img src="https://img.shields.io/badge/Machine%20Learning-483D8B?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Deep%20Learning-6A5ACD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/NLP-7B68AE?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-8A63B8?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMs-9370DB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Flask-30204D?style=for-the-badge&logo=flask&logoColor=white"/>
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=vscode,git,github,mysql,linux,pycharm,streamlit,huggingface,jupyternotebook,&theme=dark"/>
-</p>
-
----
-## ✨ Featured Projects
-
-<table align="center" width="100%">
-<tr>
-<td width="50%" valign="top" align="center">
-
-### 📈 Demand Forecasting
-
-Time-series-based demand forecasting using machine learning techniques.
-
-<a href="https://github.com/Vishwani7002/Demand-Forecasting-with-Time-Series">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-<td width="50%" valign="top" align="center">
-
-### 💬 Sentiment Analysis
-
-An NLP and machine learning project for analyzing sentiment in text.
-
-<a href="https://github.com/Vishwani7002/Sentiment-analysis">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
-
-### 🏫 Smart Campus Resource Allocation and Conflict Detection
-
-A DBMS-based resource management system featuring bookings and conflict detection.
-
-<a href="https://github.com/Vishwani7002/smart-campus-resource-management">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-<td width="50%" valign="top" align="center">
-
-### ⚖️ Legal Lens - AI Legal Document Analyser
-
-An AI tool that reads legal documents, explains them in simple words, and points out risky parts.
-
-<a href="https://github.com/Vishwani7002/legallens">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-</table>
+- Building full-stack projects and applications
+- Exploring Machine Learning, Deep Learning, NLP, RAG and LLMs
+- Creating practical AI-powered applications
+- Enjoy problem solving and turning ideas into working solutions
+- Always curious, always building, always learning
 
 ---
 
-## 🎯 Currently Exploring
+## Technical Skills
+
+**Languages:** Python, C, C++, Java, SQL, HTML, CSS, JavaScript
+
+**AI / ML:** Machine Learning, Deep Learning, NLP, RAG, LLMs
+
+**Frameworks:** Flask, FastAPI
+
+**Tools:** VS Code, Git, GitHub, Linux, PyCharm, Streamlit, Hugging Face, Jupyter Notebook
+
+---
+
+## Featured Projects
+
+| Project | Description | Tech Stack | Link |
+| :-- | :-- | :-- | :-: |
+| **Demand Forecasting** | Time-series demand forecasting using machine learning techniques. | Python, PyTorch Forecasting, Temporal Fusion Transformers, FastAPI, MLflow, Optuna | [View](https://github.com/Vishwani7002/Demand-Forecasting-with-Time-Series) |
+| **Sentiment Analysis** | An NLP and machine learning project for analyzing sentiment in text. | Python, PyTorch, Hugging Face Transformers, FastAPI | [View](https://github.com/Vishwani7002/Sentiment-analysis) |
+| **Smart Campus Resource Allocation and Conflict Detection** | A DBMS-based resource management system with bookings and conflict detection. | Python, Flask, SQLite, SQL, REST APIs, JavaScript | [View](https://github.com/Vishwani7002/smart-campus-resource-management) |
+| **Legal Lens** | An AI tool that reads legal documents, explains them in simple words, and points out risky parts. | Python, NLP, Generative AI | [View](https://github.com/Vishwani7002/legallens) |
+
+---
+
+## Currently Exploring
 
 - Retrieval-Augmented Generation (RAG)
 - Large Language Models (LLMs)
@@ -130,11 +55,6 @@ An AI tool that reads legal documents, explains them in simple words, and points
 
 <div align="center">
 
-😌 My Formula 3E's : **Explore. Experiment. Evolve.**
+**Explore. Experiment. Evolve.** 💜
 
-Currently Building My Own Path, Debugging. 💜
-
-<br/>
-A Curious Bud Exploring How Things Actually Work!!
 </div>
-
