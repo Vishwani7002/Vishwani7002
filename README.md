@@ -2,7 +2,7 @@
 
 # Vishwani Venishetty
 
-Artificial Intelligence • Machine Learning • RAG, LLMs • NLP • Full Stack Development
+• AI & Machine Learning • RAG, LLMs • NLP • Full Stack Development
 
 [GitHub](https://github.com/Vishwani7002) &nbsp;|&nbsp; [LinkedIn](https://linkedin.com/in/vishwani-v7) &nbsp;|&nbsp; [Email](mailto:vishwanivenishetty03@gmail.com)
 
