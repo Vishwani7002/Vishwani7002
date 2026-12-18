@@ -34,7 +34,7 @@ Artificial Intelligence • Machine Learning • RAG, LLMs • NLP • Full Stac
 
 ## Featured Projects
 
-| Project | Description | Tech Stack | Link |
+| Project | Description | Tech Stack |
 | :-- | :-- | :-- | :-: |
 | **Demand Forecasting** | Predicts retail sales from past sales data using Temporal Fusion Transformers. Models are tuned with Optuna and tracked with MLflow. A FastAPI backend and interactive charts help with demand analysis and inventory planning. | Python, PyTorch Forecasting, Temporal Fusion Transformers, FastAPI, MLflow, Optuna |
 | **Sentiment Analysis** | Classifies Amazon reviews as positive, negative or neutral. DistilBERT was trained on 50,000+ reviews and reaches a 93% F1-score. Quantization makes the model 40% smaller, and FastAPI gives instant predictions for single or bulk text. | Python, PyTorch, Hugging Face Transformers, FastAPI | 
